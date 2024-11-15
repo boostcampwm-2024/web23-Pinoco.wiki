@@ -20,6 +20,6 @@
 
 
 ### 발표
-1️⃣  [1주차 발표]([week1.pdf](https://github.com/user-attachments/files/17771361/week1.pdf)) <br/>
+1️⃣  [1주차 발표](https://github.com/user-attachments/files/17771361/week1.pdf) <br/>
 2️⃣  [2주차 발표]() <br/>
-3️⃣  [3주차 발표]([Web23_Week3.pdf](https://github.com/user-attachments/files/17771341/Web23_Week3.pdf)) <br/>
+3️⃣  [3주차 발표](https://github.com/user-attachments/files/17771341/Web23_Week3.pdf) <br/>
