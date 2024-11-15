@@ -11,23 +11,16 @@
 ### 회고
 1️⃣  [Week1회고](https://lush-collision-539.notion.site/Week-1-130b0f9caa698175923fd55be7411377?pvs=74) <br/>
 2️⃣  [Week2회고](https://lush-collision-539.notion.site/Week2-e486085892b44b63bdd9e9ee766c42f7?pvs=74) <br/>
-3️⃣  [Week3회고]() <br/>
-4️⃣  [Week4회고]() <br/>
-5️⃣  [Week5회고]() <br/>
-6️⃣  [Week6회고]() <br/>
+3️⃣  [Week3회고](https://lush-collision-539.notion.site/Week3-13fb0f9caa6980569606d6887ecee12c?pvs=4) <br/>
+
 
 ### 멘토링
 1️⃣  [1주차 멘토링 일지](https://lush-collision-539.notion.site/Week-1-130b0f9caa69817da9c5c9ba6f46af18) <br/>
-2️⃣  [2주차 멘토링 일지]() <br/>
 3️⃣  [3주차 멘토링 일지](https://lush-collision-539.notion.site/Week-3-1ad1496ae3dc4c70837edc542da10a9b?pvs=74) <br/>
-4️⃣  [4주차 멘토링 일지]() <br/>
-5️⃣  [5주차 멘토링 일지]() <br/>
-6️⃣  [6주차 멘토링 일지]() <br/>
+
 
 ### 발표
 1️⃣  [1주차 발표]() <br/>
 2️⃣  [2주차 발표]() <br/>
-3️⃣  [3주차 발표]() <br/>
-4️⃣  [4주차 발표]() <br/>
-5️⃣  [5주차 발표]() <br/>
-6️⃣  [6주차 발표]() <br/>
+3️⃣  [3주차 발표]([Web23_Week3.pdf](https://github.com/user-attachments/files/17771341/Web23_Week3.pdf)
+) <br/>
