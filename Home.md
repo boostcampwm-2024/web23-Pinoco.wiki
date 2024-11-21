@@ -7,6 +7,8 @@
 ## 👉🏻 [Pinoco 보러가기](https://pinoco.site/)
 
 <p align=center>
+  <a href="https:pinoco.site">배포주소</a>
+  &nbsp; | &nbsp;  
   <a href="https://lush-collision-539.notion.site/Pinoco-12fb0f9caa698078bcc1eeb19b3a301c?pvs=74">팀 노션</a>
   &nbsp; | &nbsp; 
   <a href="https://www.figma.com/design/P48gH3lKlbN1tQ4oFeKzxP/Pinoco?node-id=0-1&t=ZcZl3EQfD2ZaGnQh-1">피그마</a>
