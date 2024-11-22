@@ -47,7 +47,7 @@
 <br/>
 
 # 📙 Pinoco(피노코) 게임 규칙
-
+[게임API](https://www.notion.so/API-144b0f9caa698002bf8bd1a69a003ec2)
 ### 게임 규칙
 
 1. **주제 및 제시어 설정**
