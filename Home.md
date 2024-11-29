@@ -67,7 +67,7 @@
 
 
 ## 시스템 아키텍처
-![image](https://github.com/user-attachments/assets/14512645-3e1e-40a3-9ff4-ffb680218298)
+![image](https://github.com/user-attachments/assets/37fb42bf-99cf-4ac1-9abe-647ab8cc0e73)
 
 <br />
 
