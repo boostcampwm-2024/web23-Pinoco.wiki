@@ -11,6 +11,7 @@
 1️⃣  [Week1회고](https://lush-collision-539.notion.site/Week-1-130b0f9caa698175923fd55be7411377?pvs=74) <br/>
 2️⃣  [Week2회고](https://lush-collision-539.notion.site/Week2-e486085892b44b63bdd9e9ee766c42f7?pvs=74) <br/>
 3️⃣  [Week3회고](https://lush-collision-539.notion.site/Week3-13fb0f9caa6980569606d6887ecee12c?pvs=4) <br/>
+4️⃣  [Week4회고](https://lush-collision-539.notion.site/Week4-140b0f9caa6980b28d0cd7a83dc8b670) <br/>
 
 
 ### 멘토링
