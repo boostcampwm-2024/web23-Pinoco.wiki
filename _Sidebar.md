@@ -15,7 +15,7 @@
 - 🗣️ [컨벤션](https://github.com/boostcampwm-2024/web23-Pinoco/wiki/Convention)
 
 ## 📔 개발 문서
-- [gameserver API 명세서]()
-- [게임 로직 API 명세서]()
+- [gameserver API 명세서](https://lush-collision-539.notion.site/gameserver-API-130b0f9caa6981b3a6cdf99997712573?pvs=74)
+- [게임 로직 API 명세서](https://lush-collision-539.notion.site/API-144b0f9caa698002bf8bd1a69a003ec2)
 
 ## 📔 기술적 도전
