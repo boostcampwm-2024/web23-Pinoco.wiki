@@ -6,8 +6,12 @@
 - 🎯 [게임 메뉴얼]()
 - 🎨 [피그마](https://www.figma.com/design/P48gH3lKlbN1tQ4oFeKzxP/Pinoco?node-id=0-1&t=ZcZl3EQfD2ZaGnQh-1)  
 
+## 회의 기록
+- 📢 [회의 기록]()
+- 📝 [스크럼 기록]()
+
 ## 📏 팀 룰
-- [그라운드 룰](https://github.com/boostcampwm-2024/web23-Pinoco/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
+- 📕 [그라운드 룰](https://github.com/boostcampwm-2024/web23-Pinoco/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 
 ## 📔 개발 문서
 - [gameserver API 명세서]()
