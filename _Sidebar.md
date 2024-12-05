@@ -3,7 +3,7 @@
 ## 👋🏻 소개
 - 📚 [팀 노션](https://lush-collision-539.notion.site/Pinoco-12fb0f9caa698078bcc1eeb19b3a301c?pvs=74)  
 - 🤥 [프로젝트 소개](https://github.com/boostcampwm-2024/web23-Pinoco/wiki#%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%86%8C%EA%B0%9C)
-- 🎯 [게임 메뉴얼]()
+- 🎯 [게임 메뉴얼](https://lush-collision-539.notion.site/151b0f9caa6980e9b298cae8b7a11ebc)
 - 🎨 [피그마](https://www.figma.com/design/P48gH3lKlbN1tQ4oFeKzxP/Pinoco?node-id=0-1&t=ZcZl3EQfD2ZaGnQh-1)  
 
 ## 회의 기록
