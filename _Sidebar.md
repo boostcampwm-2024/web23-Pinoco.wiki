@@ -7,3 +7,12 @@
 📅 [데일리 스크럼](https://www.notion.so/130b0f9caa69814581cafb367a6221bc)  
 
 
+<details>
+  <summary> 📔 개발 위키</summary>  
+  - 항목 1
+  - 항목 2
+  - 항목 3
+  
+  추가적으로 필요한 내용을 작성할 수 있습니다.
+  
+</details>
