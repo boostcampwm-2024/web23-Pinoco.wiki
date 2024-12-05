@@ -18,4 +18,9 @@
 - [gameserver API 명세서](https://lush-collision-539.notion.site/gameserver-API-130b0f9caa6981b3a6cdf99997712573?pvs=74)
 - [게임 로직 API 명세서](https://lush-collision-539.notion.site/API-144b0f9caa698002bf8bd1a69a003ec2)
 
-## 📔 기술적 도전
+## 📔 개발 위키
+- 태윤 - [Socket.io를 선택한 이유]()
+- 태윤 - [하나의 소켓을 사용하자]()
+- 태윤 - [채팅 영역 UX 개선]()
+- 태윤 - [타이머 성능 개선]()
+- 태윤 - [페이지 초기 로딩 속도 개선 및 렌더링 최적화]()
