@@ -7,25 +7,3 @@
 📅 [데일리 스크럼](https://www.notion.so/130b0f9caa69814581cafb367a6221bc)  
 
 
-### 회고
-1️⃣  [Week1회고](https://lush-collision-539.notion.site/Week-1-130b0f9caa698175923fd55be7411377?pvs=74) <br/>
-2️⃣  [Week2회고](https://lush-collision-539.notion.site/Week2-e486085892b44b63bdd9e9ee766c42f7?pvs=74) <br/>
-3️⃣  [Week3회고](https://lush-collision-539.notion.site/Week3-13fb0f9caa6980569606d6887ecee12c?pvs=4) <br/>
-4️⃣  [Week4회고](https://lush-collision-539.notion.site/Week4-140b0f9caa6980b28d0cd7a83dc8b670) <br/>
-
-
-### 멘토링
-1️⃣  [1주차 멘토링 일지](https://lush-collision-539.notion.site/Week-1-130b0f9caa69817da9c5c9ba6f46af18) <br/>
-3️⃣  [3주차 멘토링 일지](https://lush-collision-539.notion.site/Week-3-1ad1496ae3dc4c70837edc542da10a9b?pvs=74) <br/>
-5️⃣  [5주차 멘토링 일지](https://lush-collision-539.notion.site/Week-5-14cb0f9caa698021a008eb5c016b1af9) <br/>
-
-
-
-### 발표
-1️⃣  [1주차 발표](https://github.com/user-attachments/files/17771361/week1.pdf) <br/>
-2️⃣  [2주차 발표](https://github.com/user-attachments/files/17771400/week2.pdf) <br/>
-3️⃣  [3주차 발표](https://github.com/user-attachments/files/17771341/Web23_Week3.pdf) <br/>
-4️⃣  [4주차 발표](https://github.com/user-attachments/files/17866444/4.pdf) <br/>
-5️⃣  [5주차 발표](https://github.com/user-attachments/files/17955782/week5.pdf) <br/>
-
-
