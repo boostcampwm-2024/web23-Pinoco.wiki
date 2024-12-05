@@ -9,7 +9,7 @@
 ## 📏 팀 룰
 - [그라운드 룰](https://github.com/boostcampwm-2024/web23-Pinoco/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 
-## 개발 문서
+## 📔 개발 문서
 - [gameserver API 명세서]()
 - [게임 로직 API 명세서]()
 - [WebRTC API 명세서]()
