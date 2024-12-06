@@ -28,3 +28,7 @@
 - ### 경준
 - ### 찬
 - ### 영준
+  - [[영준] React Portal로 독립적인 UI 구현하기](https://www.notion.so/React-Portal-UI-13bb0f9caa69800498cbe23b7f22fd7f?pvs=4)
+  - [[영준] CI 세팅 과정](https://www.notion.so/CI-143b0f9caa6980fb8a35f2b7f8aec943?pvs=4)
+  - [[영준] Tailwind CSS를 ARABOZA](https://www.notion.so/Tailwind-CSS-ARABOZA-154b0f9caa6980daa33ddcdf119242b9?pvs=4)
+  - [[영준] useCallback으로 이벤트 핸들러 최적화](https://www.notion.so/useCallback-6620d41f564a45bca8e6a5a394c5183c?pvs=4)
