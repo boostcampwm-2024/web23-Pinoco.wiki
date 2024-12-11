@@ -20,7 +20,7 @@
 
 ## 📔 개발 위키
 - ### 태윤
-  - [[태윤] Socket.io를 선택한 이유]()
+  - [[태윤] Socket.io를 선택한 이유](https://github.com/boostcampwm-2024/web23-Pinoco/wiki/%EA%B0%9C%EB%B0%9C-%EB%AC%B8%EC%84%9C#-socketio%EB%A5%BC-%EC%84%A0%ED%83%9D%ED%95%9C-%EC%9D%B4%EC%9C%A0)
   - [[태윤] 하나의 소켓을 사용하자]()
   - [[태윤] 채팅 영역 UX 개선]()
   - [[태윤] 타이머 성능 개선]()
