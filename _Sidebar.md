@@ -24,7 +24,7 @@
   - [[태윤] 하나의 소켓을 사용하자](https://github.com/boostcampwm-2024/web23-Pinoco/wiki/%EA%B0%9C%EB%B0%9C-%EB%AC%B8%EC%84%9C#-%ED%95%98%EB%82%98%EC%9D%98-%EC%86%8C%EC%BC%93%EC%9D%84-%EC%82%AC%EC%9A%A9%ED%95%98%EC%9E%90)
   - [[태윤] 채팅 영역 UX 개선](https://github.com/boostcampwm-2024/web23-Pinoco/wiki/%EA%B0%9C%EB%B0%9C-%EB%AC%B8%EC%84%9C#-%EC%B1%84%ED%8C%85-%EC%98%81%EC%97%AD-ux-%EA%B0%9C%EC%84%A0)
   - [[태윤] 타이머 성능 개선](https://github.com/boostcampwm-2024/web23-Pinoco/wiki/%EA%B0%9C%EB%B0%9C-%EB%AC%B8%EC%84%9C#-%ED%83%80%EC%9D%B4%EB%A8%B8-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0)
-  - [[태윤] 페이지 초기 로딩 속도 개선 및 렌더링 최적화]()
+  - [[태윤] 페이지 초기 로딩 속도 개선 및 렌더링 최적화](https://github.com/boostcampwm-2024/web23-Pinoco/wiki/%EA%B0%9C%EB%B0%9C-%EB%AC%B8%EC%84%9C#-%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%B4%88%EA%B8%B0-%EB%A1%9C%EB%94%A9-%EC%86%8D%EB%8F%84-%EA%B0%9C%EC%84%A0-%EB%B0%8F-%EB%A0%8C%EB%8D%94%EB%A7%81-%EC%B5%9C%EC%A0%81%ED%99%94)
 - ### 경준
 - ### 찬
 - ### 영준
